@@ -1,0 +1,241 @@
+{
+  "plugin": {
+    "totalDownloads": 58,
+    "stargazers": 0,
+    "createdAt": "2026-12-06T12:50:05Z",
+    "latestReleaseAt": "2026-12-10T10:11:05Z",
+    "lastCommitDate": "2026-12-10T10:11:04Z",
+    "commitCountInLast24Months": 872,
+    "totalReleases": 41,
+    "releases": [
+      {
+        "publishedAt": "2026-12-06T13:47:20Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-06T13:55:18Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-06T15:29:58Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-06T16:54:14Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-06T17:08:17Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-06T17:35:44Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-06T18:05:07Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-06T18:22:32Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-06T19:02:27Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-06T19:21:09Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-06T19:42:06Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-06T20:50:16Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-06T21:01:40Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-06T21:20:27Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-06T21:32:28Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-06T21:43:56Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-06T22:24:43Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-06T22:56:38Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-06T23:13:51Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-07T08:47:56Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-07T09:08:23Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-07T09:44:59Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-07T10:02:08Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-07T10:23:59Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-07T10:55:27Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-12-07T14:05:01Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-07T20:30:13Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-07T20:48:10Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-12-07T21:37:24Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-08T09:36:37Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-08T10:01:49Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-08T12:54:53Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-08T17:57:38Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-09T18:05:09Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-09T21:11:05Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-09T21:52:07Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-09T23:34:08Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-10T01:09:19Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-10T02:36:38Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-10T04:04:32Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-10T10:11:05Z",
+        "downloads": 7
+      }
+    ],
+    "openIssues": [
+      {
+        "label": "bug",
+        "createdAt": "2026-12-08T18:10:57Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-09T20:38:40Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-09T21:24:51Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-09T21:28:08Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-11T07:01:43Z"
+      }
+    ],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "duplicate",
+        "createdAt": "2026-12-08T16:41:30Z",
+        "closedAt": "2026-12-09T20:05:03Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "duplicate",
+        "createdAt": "2026-12-09T20:42:08Z",
+        "closedAt": "2026-12-09T21:05:11Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "duplicate",
+        "createdAt": "2026-12-09T20:42:28Z",
+        "closedAt": "2026-12-09T21:05:20Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "duplicate",
+        "createdAt": "2026-12-09T20:47:58Z",
+        "closedAt": "2026-12-09T21:05:32Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "duplicate",
+        "createdAt": "2026-12-09T21:26:01Z",
+        "closedAt": "2026-12-09T22:46:39Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "duplicate",
+        "createdAt": "2026-12-09T21:42:51Z",
+        "closedAt": "2026-12-09T22:46:54Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2026-12-11T12:27:24.536Z"
+}

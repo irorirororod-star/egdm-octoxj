@@ -1,0 +1,147 @@
+{
+  "plugin": {
+    "totalDownloads": 5542,
+    "stargazers": 25,
+    "createdAt": "2026-05-06T18:19:32Z",
+    "latestReleaseAt": "2026-12-10T04:10:22Z",
+    "lastCommitDate": "2026-12-10T04:10:21Z",
+    "commitCountInLast24Months": 46,
+    "totalReleases": 16,
+    "releases": [
+      {
+        "publishedAt": "2026-05-06T18:19:56Z",
+        "downloads": 15
+      },
+      {
+        "publishedAt": "2026-05-10T07:06:38Z",
+        "downloads": 12
+      },
+      {
+        "publishedAt": "2026-05-10T07:54:01Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-05-10T08:26:15Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-05-11T20:03:32Z",
+        "downloads": 73
+      },
+      {
+        "publishedAt": "2026-05-16T05:59:12Z",
+        "downloads": 278
+      },
+      {
+        "publishedAt": "2026-05-16T06:26:38Z",
+        "downloads": 279
+      },
+      {
+        "publishedAt": "2026-05-16T06:41:05Z",
+        "downloads": 328
+      },
+      {
+        "publishedAt": "2026-05-18T07:21:08Z",
+        "downloads": 293
+      },
+      {
+        "publishedAt": "2026-05-18T19:32:15Z",
+        "downloads": 278
+      },
+      {
+        "publishedAt": "2026-05-18T19:40:06Z",
+        "downloads": 278
+      },
+      {
+        "publishedAt": "2026-05-18T19:46:03Z",
+        "downloads": 276
+      },
+      {
+        "publishedAt": "2026-05-18T19:54:47Z",
+        "downloads": 298
+      },
+      {
+        "publishedAt": "2026-05-19T19:06:55Z",
+        "downloads": 529
+      },
+      {
+        "publishedAt": "2026-06-06T07:14:31Z",
+        "downloads": 2535
+      },
+      {
+        "publishedAt": "2026-12-10T04:10:22Z",
+        "downloads": 44
+      }
+    ],
+    "openIssues": [
+      {
+        "label": "bug",
+        "createdAt": "2026-05-19T14:13:17Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-05-24T23:19:08Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-05-28T08:10:20Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-06-22T12:29:31Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-07-27T08:51:49Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-08-02T05:04:39Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-09-25T19:27:33Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-09-25T20:41:31Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-10-03T18:34:43Z"
+      }
+    ],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-05-13T19:26:17Z",
+        "closedAt": "2026-05-18T05:26:25Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-05-18T07:28:46Z",
+        "closedAt": "2026-05-30T07:51:59Z"
+      }
+    ],
+    "openPRs": [
+      {
+        "createdAt": "2026-09-08T23:54:10Z"
+      }
+    ],
+    "closedPRs": [
+      {
+        "createdAt": "2026-10-03T19:50:43Z",
+        "closedAt": "2026-11-13T18:08:59Z"
+      }
+    ],
+    "mergedPRs": [
+      {
+        "createdAt": "2026-05-20T02:09:53Z",
+        "mergedAt": "2026-05-30T07:47:40Z"
+      }
+    ]
+  },
+  "now": "2026-12-11T12:26:10.033Z"
+}

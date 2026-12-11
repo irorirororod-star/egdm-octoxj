@@ -1,0 +1,310 @@
+{
+  "plugin": {
+    "totalDownloads": 846,
+    "stargazers": 1,
+    "createdAt": "2026-07-28T23:32:29Z",
+    "latestReleaseAt": "2026-12-09T13:59:41Z",
+    "lastCommitDate": "2026-12-09T13:59:23Z",
+    "commitCountInLast24Months": 120,
+    "totalReleases": 71,
+    "releases": [
+      {
+        "publishedAt": "2026-07-28T23:48:56Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-07-29T22:46:09Z",
+        "downloads": 17
+      },
+      {
+        "publishedAt": "2026-07-30T21:50:28Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-07-31T11:03:09Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-07-31T21:39:11Z",
+        "downloads": 17
+      },
+      {
+        "publishedAt": "2026-08-04T01:13:12Z",
+        "downloads": 12
+      },
+      {
+        "publishedAt": "2026-08-05T04:44:52Z",
+        "downloads": 21
+      },
+      {
+        "publishedAt": "2026-08-05T19:58:28Z",
+        "downloads": 14
+      },
+      {
+        "publishedAt": "2026-08-09T05:33:15Z",
+        "downloads": 26
+      },
+      {
+        "publishedAt": "2026-08-21T16:27:08Z",
+        "downloads": 8
+      },
+      {
+        "publishedAt": "2026-08-22T00:23:34Z",
+        "downloads": 20
+      },
+      {
+        "publishedAt": "2026-08-26T13:18:22Z",
+        "downloads": 28
+      },
+      {
+        "publishedAt": "2026-09-18T18:06:26Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-09-24T14:51:29Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-09-26T17:44:49Z",
+        "downloads": 54
+      },
+      {
+        "publishedAt": "2026-10-11T20:50:37Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-10-12T03:36:00Z",
+        "downloads": 7
+      },
+      {
+        "publishedAt": "2026-10-12T10:19:27Z",
+        "downloads": 16
+      },
+      {
+        "publishedAt": "2026-10-15T13:43:13Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-10-16T15:52:54Z",
+        "downloads": 12
+      },
+      {
+        "publishedAt": "2026-10-18T23:45:50Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-10-19T03:19:14Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-10-19T23:28:31Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-10-20T15:21:43Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-10-20T23:56:26Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-10-21T00:26:50Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-10-21T19:45:01Z",
+        "downloads": 18
+      },
+      {
+        "publishedAt": "2026-10-23T08:49:27Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-10-23T15:22:40Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-10-23T15:54:05Z",
+        "downloads": 18
+      },
+      {
+        "publishedAt": "2026-10-25T23:25:25Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-10-26T02:10:09Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-10-26T17:11:46Z",
+        "downloads": 12
+      },
+      {
+        "publishedAt": "2026-10-27T17:23:54Z",
+        "downloads": 12
+      },
+      {
+        "publishedAt": "2026-10-28T15:47:28Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-10-29T23:44:14Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-10-30T14:02:48Z",
+        "downloads": 15
+      },
+      {
+        "publishedAt": "2026-10-31T23:03:10Z",
+        "downloads": 27
+      },
+      {
+        "publishedAt": "2026-11-02T19:10:05Z",
+        "downloads": 14
+      },
+      {
+        "publishedAt": "2026-11-03T19:08:40Z",
+        "downloads": 25
+      },
+      {
+        "publishedAt": "2026-11-05T19:33:07Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-11-05T20:38:37Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-11-06T17:06:21Z",
+        "downloads": 19
+      },
+      {
+        "publishedAt": "2026-11-07T18:26:21Z",
+        "downloads": 24
+      },
+      {
+        "publishedAt": "2026-11-10T07:52:14Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-11-10T15:21:23Z",
+        "downloads": 8
+      },
+      {
+        "publishedAt": "2026-11-11T10:15:46Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-11-11T19:27:07Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-11-12T18:45:51Z",
+        "downloads": 15
+      },
+      {
+        "publishedAt": "2026-11-14T03:50:32Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-11-14T17:35:08Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-11-15T11:07:38Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-11-16T00:59:22Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-11-16T10:24:47Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-11-16T10:41:04Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-16T15:41:08Z",
+        "downloads": 9
+      },
+      {
+        "publishedAt": "2026-11-18T00:37:40Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-11-18T05:47:37Z",
+        "downloads": 17
+      },
+      {
+        "publishedAt": "2026-11-20T19:03:24Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-11-21T10:05:11Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-11-22T18:32:47Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-11-22T20:04:37Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-11-23T09:55:24Z",
+        "downloads": 26
+      },
+      {
+        "publishedAt": "2026-11-30T08:43:15Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-12-02T12:32:25Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-12-03T15:06:35Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-04T01:16:17Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-04T02:06:21Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-12-04T14:22:14Z",
+        "downloads": 14
+      },
+      {
+        "publishedAt": "2026-12-06T12:36:12Z",
+        "downloads": 21
+      },
+      {
+        "publishedAt": "2026-12-09T13:59:41Z",
+        "downloads": 14
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-07-29T19:57:48Z",
+        "closedAt": "2026-07-31T22:29:06Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2026-12-11T12:21:25.711Z"
+}

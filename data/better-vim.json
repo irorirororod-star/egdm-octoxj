@@ -1,0 +1,113 @@
+{
+  "plugin": {
+    "totalDownloads": 5401,
+    "stargazers": 7,
+    "createdAt": "2026-02-13T22:10:35Z",
+    "latestReleaseAt": "2026-06-06T20:18:04Z",
+    "lastCommitDate": "2026-06-06T20:23:05Z",
+    "commitCountInLast24Months": 46,
+    "totalReleases": 11,
+    "releases": [
+      {
+        "publishedAt": "2026-05-09T15:24:48Z",
+        "downloads": 47
+      },
+      {
+        "publishedAt": "2026-05-09T15:36:35Z",
+        "downloads": 430
+      },
+      {
+        "publishedAt": "2026-05-10T17:22:10Z",
+        "downloads": 431
+      },
+      {
+        "publishedAt": "2026-05-11T18:35:11Z",
+        "downloads": 463
+      },
+      {
+        "publishedAt": "2026-05-16T22:16:29Z",
+        "downloads": 473
+      },
+      {
+        "publishedAt": "2026-05-24T09:43:49Z",
+        "downloads": 442
+      },
+      {
+        "publishedAt": "2026-05-25T19:02:56Z",
+        "downloads": 456
+      },
+      {
+        "publishedAt": "2026-05-29T21:12:45Z",
+        "downloads": 461
+      },
+      {
+        "publishedAt": "2026-06-02T07:21:25Z",
+        "downloads": 463
+      },
+      {
+        "publishedAt": "2026-06-05T20:17:54Z",
+        "downloads": 446
+      },
+      {
+        "publishedAt": "2026-06-06T20:18:04Z",
+        "downloads": 1289
+      }
+    ],
+    "openIssues": [
+      {
+        "label": "bug",
+        "createdAt": "2026-06-25T19:56:01Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-10-14T16:59:43Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-11-04T18:19:08Z"
+      }
+    ],
+    "closedIssues": [
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-05-14T20:49:32Z",
+        "closedAt": "2026-05-29T18:22:57Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-05-24T20:43:30Z",
+        "closedAt": "2026-05-25T18:56:09Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-05-25T19:00:05Z",
+        "closedAt": "2026-05-25T19:27:59Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-06-05T11:41:32Z",
+        "closedAt": "2026-06-05T20:10:54Z"
+      }
+    ],
+    "openPRs": [
+      {
+        "createdAt": "2026-07-16T12:51:34Z"
+      },
+      {
+        "createdAt": "2026-10-14T17:41:49Z"
+      }
+    ],
+    "closedPRs": [],
+    "mergedPRs": [
+      {
+        "createdAt": "2026-05-17T17:04:07Z",
+        "mergedAt": "2026-06-02T07:07:34Z"
+      }
+    ]
+  },
+  "now": "2026-12-11T12:20:59.377Z"
+}
