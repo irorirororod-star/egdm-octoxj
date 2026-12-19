@@ -1,0 +1,86 @@
+{
+  "plugin": {
+    "totalDownloads": 62,
+    "stargazers": 0,
+    "createdAt": "2026-06-17T14:49:30Z",
+    "latestReleaseAt": "2026-11-17T16:09:32Z",
+    "lastCommitDate": "2026-12-15T05:44:27Z",
+    "commitCountInLast24Months": 133,
+    "totalReleases": 2,
+    "releases": [
+      {
+        "publishedAt": "2026-11-17T15:53:32Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-17T16:09:32Z",
+        "downloads": 59
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-17T07:40:29Z",
+        "closedAt": "2026-11-18T21:54:41Z"
+      }
+    ],
+    "openPRs": [
+      {
+        "createdAt": "2026-12-08T05:44:42Z"
+      },
+      {
+        "createdAt": "2026-12-15T05:44:15Z"
+      },
+      {
+        "createdAt": "2026-12-15T05:44:21Z"
+      }
+    ],
+    "closedPRs": [
+      {
+        "createdAt": "2026-11-24T05:45:33Z",
+        "closedAt": "2026-12-01T06:02:09Z"
+      },
+      {
+        "createdAt": "2026-12-01T06:01:52Z",
+        "closedAt": "2026-12-08T05:44:34Z"
+      },
+      {
+        "createdAt": "2026-12-01T06:02:00Z",
+        "closedAt": "2026-12-08T05:44:20Z"
+      },
+      {
+        "createdAt": "2026-12-01T06:02:09Z",
+        "closedAt": "2026-12-15T05:44:19Z"
+      },
+      {
+        "createdAt": "2026-12-08T05:44:17Z",
+        "closedAt": "2026-12-15T05:44:25Z"
+      }
+    ],
+    "mergedPRs": [
+      {
+        "createdAt": "2026-11-17T14:41:16Z",
+        "mergedAt": "2026-11-17T15:12:43Z"
+      },
+      {
+        "createdAt": "2026-11-17T14:41:20Z",
+        "mergedAt": "2026-11-17T15:07:58Z"
+      },
+      {
+        "createdAt": "2026-11-17T14:42:51Z",
+        "mergedAt": "2026-11-17T15:13:50Z"
+      },
+      {
+        "createdAt": "2026-11-17T14:43:02Z",
+        "mergedAt": "2026-11-17T15:10:33Z"
+      },
+      {
+        "createdAt": "2026-11-17T14:43:11Z",
+        "mergedAt": "2026-11-17T15:09:40Z"
+      }
+    ]
+  },
+  "now": "2026-12-19T02:58:33.774Z"
+}

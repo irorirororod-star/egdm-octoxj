@@ -1,0 +1,191 @@
+{
+  "plugin": {
+    "totalDownloads": 1072,
+    "stargazers": 1,
+    "createdAt": "2026-09-16T22:08:42Z",
+    "latestReleaseAt": "2026-12-12T09:20:25Z",
+    "lastCommitDate": "2026-12-15T20:55:16Z",
+    "commitCountInLast24Months": 528,
+    "totalReleases": 22,
+    "releases": [
+      {
+        "publishedAt": "2026-09-18T13:52:43Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-09-18T14:12:58Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-09-18T16:06:27Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-09-18T17:03:38Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-09-18T20:09:55Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-09-18T20:41:09Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-09-18T20:56:15Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-09-18T21:27:50Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-09-18T21:28:50Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-09-18T21:36:23Z",
+        "downloads": 7
+      },
+      {
+        "publishedAt": "2026-09-19T04:17:52Z",
+        "downloads": 22
+      },
+      {
+        "publishedAt": "2026-09-23T08:10:22Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-09-23T09:50:25Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-09-23T11:15:41Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-09-23T12:57:18Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-09-23T13:23:59Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-09-23T13:30:06Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-09-23T13:58:55Z",
+        "downloads": 968
+      },
+      {
+        "publishedAt": "2026-12-12T07:40:07Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-12T08:03:36Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-12T09:06:19Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-12-12T09:20:25Z",
+        "downloads": 28
+      }
+    ],
+    "openIssues": [
+      {
+        "label": "bug",
+        "createdAt": "2026-09-19T01:45:36Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-11-25T19:46:03Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-11-25T23:32:50Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-12T06:05:12Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-12T06:09:45Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-12T06:16:34Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-12T06:19:01Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-12T06:35:17Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-14T06:37:56Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-14T06:38:11Z"
+      }
+    ],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-09-17T16:43:23Z",
+        "closedAt": "2026-09-18T16:07:48Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-09-18T15:36:35Z",
+        "closedAt": "2026-11-12T13:59:43Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-09-18T15:36:58Z",
+        "closedAt": "2026-09-18T16:10:56Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-09-18T15:37:35Z",
+        "closedAt": "2026-09-18T16:10:58Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-09-18T15:38:00Z",
+        "closedAt": "2026-09-18T16:11:00Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-09-19T01:05:47Z",
+        "closedAt": "2026-11-12T13:59:45Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-09-19T01:18:37Z",
+        "closedAt": "2026-11-12T13:59:46Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2026-12-19T02:53:34.096Z"
+}

@@ -1,0 +1,82 @@
+{
+  "plugin": {
+    "totalDownloads": 31,
+    "stargazers": 0,
+    "createdAt": "2026-12-13T13:27:00Z",
+    "latestReleaseAt": "2026-12-15T07:53:16Z",
+    "lastCommitDate": "2026-12-16T12:41:08Z",
+    "commitCountInLast24Months": 11,
+    "totalReleases": 2,
+    "releases": [
+      {
+        "publishedAt": "2026-12-14T18:39:41Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-12-15T07:53:16Z",
+        "downloads": 21
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-13T13:27:07Z",
+        "closedAt": "2026-12-13T13:46:08Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-13T15:03:06Z",
+        "closedAt": "2026-12-13T15:06:53Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-13T15:19:56Z",
+        "closedAt": "2026-12-13T15:30:53Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-13T21:25:16Z",
+        "closedAt": "2026-12-13T21:29:16Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-14T18:37:40Z",
+        "closedAt": "2026-12-14T18:40:00Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-14T18:40:45Z",
+        "closedAt": "2026-12-14T18:41:40Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-14T19:16:30Z",
+        "closedAt": "2026-12-14T19:17:22Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-15T07:43:45Z",
+        "closedAt": "2026-12-15T07:53:31Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-15T20:06:59Z",
+        "closedAt": "2026-12-15T20:07:29Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2026-12-19T02:50:04.612Z"
+}
