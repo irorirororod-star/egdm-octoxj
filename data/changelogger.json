@@ -1,0 +1,64 @@
+{
+  "plugin": {
+    "totalDownloads": 78,
+    "stargazers": 2,
+    "createdAt": "2026-12-07T12:24:25Z",
+    "latestReleaseAt": "2026-12-15T08:39:36Z",
+    "lastCommitDate": "2026-12-15T08:39:35Z",
+    "commitCountInLast24Months": 90,
+    "totalReleases": 8,
+    "releases": [
+      {
+        "publishedAt": "2026-12-08T12:33:11Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-08T13:34:14Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-12-09T06:36:24Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-12-08T09:39:34Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-12-10T07:49:08Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-12-11T07:54:01Z",
+        "downloads": 8
+      },
+      {
+        "publishedAt": "2026-12-11T13:27:08Z",
+        "downloads": 12
+      },
+      {
+        "publishedAt": "2026-12-15T08:39:36Z",
+        "downloads": 21
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-12-11T09:39:02Z",
+        "closedAt": "2026-12-11T13:20:55Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-14T13:36:55Z",
+        "closedAt": "2026-12-15T08:28:42Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2026-12-26T03:36:30.251Z"
+}

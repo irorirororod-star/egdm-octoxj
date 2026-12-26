@@ -1,0 +1,39 @@
+{
+  "plugin": {
+    "totalDownloads": 218,
+    "stargazers": 2,
+    "createdAt": "2026-09-21T08:06:33Z",
+    "latestReleaseAt": "2026-12-24T09:08:26Z",
+    "lastCommitDate": "2026-12-24T08:59:27Z",
+    "commitCountInLast24Months": 12,
+    "totalReleases": 5,
+    "releases": [
+      {
+        "publishedAt": "2026-09-21T08:27:08Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-09-22T07:50:43Z",
+        "downloads": 56
+      },
+      {
+        "publishedAt": "2026-10-09T09:25:46Z",
+        "downloads": 7
+      },
+      {
+        "publishedAt": "2026-10-09T10:39:18Z",
+        "downloads": 130
+      },
+      {
+        "publishedAt": "2026-12-24T09:08:26Z",
+        "downloads": 14
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2026-12-26T03:26:05.464Z"
+}
