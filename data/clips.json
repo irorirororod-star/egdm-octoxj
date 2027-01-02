@@ -1,0 +1,184 @@
+{
+  "plugin": {
+    "totalDownloads": 263,
+    "stargazers": 0,
+    "createdAt": "2026-11-22T03:05:24Z",
+    "latestReleaseAt": "2027-01-01T06:52:51Z",
+    "lastCommitDate": "2027-01-01T06:52:17Z",
+    "commitCountInLast24Months": 55,
+    "totalReleases": 40,
+    "releases": [
+      {
+        "publishedAt": "2026-11-22T04:07:17Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-11-22T12:21:34Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-11-22T12:38:54Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-11-22T12:57:54Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-22T13:17:57Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-22T13:24:32Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-11-22T13:41:00Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-22T14:11:02Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-22T14:32:32Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-22T15:37:18Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-11-22T16:04:34Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-11-22T18:34:08Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-11-22T23:26:20Z",
+        "downloads": 18
+      },
+      {
+        "publishedAt": "2026-11-25T22:55:00Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-25T23:38:23Z",
+        "downloads": 23
+      },
+      {
+        "publishedAt": "2026-12-05T14:44:33Z",
+        "downloads": 8
+      },
+      {
+        "publishedAt": "2026-12-06T13:56:23Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-12-10T23:24:22Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-11T02:27:40Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-11T02:37:32Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-11T02:46:24Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-11T11:51:26Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-11T12:00:40Z",
+        "downloads": 8
+      },
+      {
+        "publishedAt": "2026-12-11T22:28:24Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-12-13T01:57:53Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-12-13T12:14:49Z",
+        "downloads": 15
+      },
+      {
+        "publishedAt": "2026-12-18T02:25:54Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-18T02:35:50Z",
+        "downloads": 11
+      },
+      {
+        "publishedAt": "2026-12-19T12:26:28Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-12-19T23:24:00Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-12-20T14:20:09Z",
+        "downloads": 14
+      },
+      {
+        "publishedAt": "2026-12-23T02:44:02Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-23T03:08:11Z",
+        "downloads": 12
+      },
+      {
+        "publishedAt": "2026-12-24T11:23:23Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-12-24T16:01:35Z",
+        "downloads": 23
+      },
+      {
+        "publishedAt": "2026-12-31T03:13:15Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-12-31T14:17:46Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-31T19:05:56Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-12-31T20:35:42Z",
+        "downloads": 9
+      },
+      {
+        "publishedAt": "2027-01-01T06:52:51Z",
+        "downloads": 10
+      }
+    ],
+    "openIssues": [
+      {
+        "label": "bug",
+        "createdAt": "2026-12-23T13:28:08Z"
+      }
+    ],
+    "closedIssues": [],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2027-01-02T04:02:07.995Z"
+}

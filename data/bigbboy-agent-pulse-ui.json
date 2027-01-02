@@ -1,0 +1,91 @@
+{
+  "plugin": {
+    "totalDownloads": 139,
+    "stargazers": 0,
+    "createdAt": "2026-12-25T11:39:00Z",
+    "latestReleaseAt": "2026-12-31T05:46:53Z",
+    "lastCommitDate": "2026-12-31T05:46:53Z",
+    "commitCountInLast24Months": 28,
+    "totalReleases": 18,
+    "releases": [
+      {
+        "publishedAt": "2026-12-25T11:39:13Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-12-25T11:50:01Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-25T11:51:15Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-12-25T11:56:24Z",
+        "downloads": 8
+      },
+      {
+        "publishedAt": "2026-12-25T12:16:16Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-12-25T12:17:09Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-12-25T12:19:33Z",
+        "downloads": 8
+      },
+      {
+        "publishedAt": "2026-12-25T13:29:51Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-12-25T16:01:37Z",
+        "downloads": 8
+      },
+      {
+        "publishedAt": "2026-12-25T17:52:48Z",
+        "downloads": 21
+      },
+      {
+        "publishedAt": "2026-12-26T16:21:54Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-26T16:56:10Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-27T11:22:51Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-27T12:14:20Z",
+        "downloads": 12
+      },
+      {
+        "publishedAt": "2026-12-28T10:33:55Z",
+        "downloads": 18
+      },
+      {
+        "publishedAt": "2026-12-31T04:11:02Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-12-31T05:39:00Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-31T05:46:53Z",
+        "downloads": 15
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2027-01-02T03:46:35.665Z"
+}

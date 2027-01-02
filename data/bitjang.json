@@ -1,0 +1,88 @@
+{
+  "plugin": {
+    "totalDownloads": 116,
+    "stargazers": 0,
+    "createdAt": "2026-12-17T16:37:35Z",
+    "latestReleaseAt": "2026-12-30T15:52:16Z",
+    "lastCommitDate": "2026-12-30T16:19:25Z",
+    "commitCountInLast24Months": 94,
+    "totalReleases": 15,
+    "releases": [
+      {
+        "publishedAt": "2026-12-18T02:38:29Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-18T03:04:09Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-18T06:02:41Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-19T02:40:44Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-19T02:55:11Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-19T13:14:41Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-19T15:25:50Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-20T12:02:18Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-12-22T04:09:02Z",
+        "downloads": 23
+      },
+      {
+        "publishedAt": "2026-12-23T08:39:07Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-23T15:30:08Z",
+        "downloads": 5
+      },
+      {
+        "publishedAt": "2026-12-24T01:24:27Z",
+        "downloads": 30
+      },
+      {
+        "publishedAt": "2026-12-29T01:54:15Z",
+        "downloads": 13
+      },
+      {
+        "publishedAt": "2026-12-30T09:22:36Z",
+        "downloads": 6
+      },
+      {
+        "publishedAt": "2026-12-30T15:52:16Z",
+        "downloads": 18
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": [
+      {
+        "createdAt": "2026-12-27T05:42:41Z",
+        "mergedAt": "2026-12-28T01:13:23Z"
+      },
+      {
+        "createdAt": "2026-12-27T05:42:50Z",
+        "mergedAt": "2026-12-28T02:34:10Z"
+      }
+    ]
+  },
+  "now": "2027-01-02T03:47:03.591Z"
+}
